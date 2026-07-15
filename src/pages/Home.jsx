@@ -4,7 +4,7 @@ import { useAuth } from "../contexts/AuthContext";
 import { useAppData } from "../contexts/AppDataContext";
 import TransactionCard from "../components/TransactionCard";
 import { formatCurrency } from "../utils/formatCurrency";
-import ctrlSpendLogo from "../assets/ctrlspend_logo.svg";
+import ctrlSpendLogo from "../assets/ctrlspend-simple-logo.svg";
 import {
   getBudgetBackgroundClass,
   getBudgetTextClass,
@@ -85,12 +85,12 @@ const Home = () => {
     <div className="min-h-screen bg-white pb-20">
       {/* Header */}
       <h1 className="pt-[8vh] text-3xl font-medium text-gray-900 text-center">
-        Welcome!
+        Ctrl+Spend Simple
         {/* Logo */}
         <div className="flex justify-center mt-6">
           <img
             src={ctrlSpendLogo}
-            alt="Ctrl Spend Logo"
+            alt="Ctrl Spend Simple Logo"
             className="h-10 w-auto"
           />
         </div>

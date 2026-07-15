@@ -1,4 +1,4 @@
-import Logo from "../assets/ctrlspend_favicon2.svg";
+import Logo from "../assets/ctrlspend-simple-favicon.svg";
 
 const LoadingScreen = () => {
   return (
@@ -6,7 +6,7 @@ const LoadingScreen = () => {
       <div className="text-center">
         <img
           src={Logo}
-          alt="Ctrl+Spend"
+          alt="Ctrl+Spend Simple Logo"
           className="mx-auto mb-4 w-[241px] h-[241px] opacity-80 translate-y-[10px]"
         />
         {/* <div className="w-6 h-6 border-2 border-lime-600 border-t-transparent rounded-full animate-spin mx-auto"></div> */}
